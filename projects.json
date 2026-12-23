@@ -16,5 +16,23 @@
     "name": "Quill",
     "icon": "src/quill.png",
     "tags": "Tauri · Rust · LLM"
+  },
+  {
+    "repo": "olegperegudov/wow-buffbot",
+    "name": "Buff Bot",
+    "icon": "docs/logo.png",
+    "tags": "World of Warcraft addon · Lua · buffs in one click"
+  },
+  {
+    "repo": "olegperegudov/wow-quartermaster",
+    "name": "Quartermaster",
+    "icon": "docs/logo.png",
+    "tags": "World of Warcraft addon · Lua · consumables"
+  },
+  {
+    "repo": "olegperegudov/wow-hearth",
+    "name": "Hearth",
+    "icon": "docs/logo.png",
+    "tags": "World of Warcraft addon · Lua · rested XP of alts"
   }
 ]
