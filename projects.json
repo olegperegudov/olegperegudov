@@ -34,5 +34,11 @@
     "name": "Hearth",
     "icon": "docs/logo.png",
     "tags": "World of Warcraft addon · Lua · rested XP of alts"
+  },
+  {
+    "repo": "olegperegudov/wow-regalia",
+    "name": "Regalia",
+    "icon": "docs/logo.png",
+    "tags": "World of Warcraft addon · Lua · gear follows your spec"
   }
 ]
